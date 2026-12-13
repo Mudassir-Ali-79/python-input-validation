@@ -10,9 +10,11 @@ A collection of Python scripts focused on input validation, boundary checking, a
  palindrome_checker.py — Standardizes mixed-case strings to verify symmetrical text.
 
 ## Sample Test Cases
-|         Script         | Sample Input      | Expected Output 
-| `grade_calculator.py`  | `84` / `-5`       | `B` / `Invalid` 
-| `password_strength.py` | `pass@123`        | `Strong` 
-| `email_validator.py`   | `user@gmail.com`  | `Valid Email` 
-| `filename_checker.py`  | `NOTES.TXT`       | `Text File` 
-| `palindrome_checker.py` | `Madam`          | `Palindrome` 
+
+| Script | Sample Input | Expected Output |
+| :--- | :--- | :--- |
+| `grade_calculator.py` | `84` / `-5` | `B` / `Invalid` |
+| `password_strength.py` | `pass@123` | `Strong` |
+| `email_validator.py` | `user@gmail.com` | `Valid Email` |
+| `filename_checker.py` | `NOTES.TXT` | `Text File` |
+| `palindrome_checker.py` | `Madam` | `Palindrome` |
